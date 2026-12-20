@@ -1,1 +1,1275 @@
 
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>GainProX (GPRX) | Blockchain, Network Stats & Mining</title>
+
+  <meta name="description" content="Explore GainProX (GPRX), a GhostRider proof-of-work cryptocurrency. View blockchain statistics, block information, network nodes, mining pools and mining resources.">
+
+  <meta name="keywords" content="GainProX, GPRX, cryptocurrency, GhostRider, blockchain, mining, mining pool, block explorer">
+
+  <meta name="author" content="GainProX">
+
+  <meta name="robots" content="index, follow">
+
+  <meta name="theme-color" content="#07111f">
+
+  <link rel="canonical" href="https://gainprox.xyz/">
+
+  <meta property="og:type" content="website">
+
+  <meta property="og:title" content="GainProX (GPRX)">
+
+  <meta property="og:description" content="Explore the GainProX blockchain, network statistics and mining ecosystem.">
+
+  <meta property="og:url" content="https://gainprox.xyz/">
+
+  <meta property="og:site_name" content="GainProX">
+
+  <meta name="twitter:card" content="summary">
+
+  <meta name="twitter:title" content="GainProX (GPRX)">
+
+  <meta name="twitter:description" content="GainProX blockchain statistics, blocks and mining information.">
+
+  <script type="application/ld+json">
+
+  {
+
+    "@context": "https://schema.org",
+
+    "@type": "WebSite",
+
+    "name": "GainProX",
+
+    "alternateName": "GPRX",
+
+    "url": "https://gainprox.xyz/",
+
+    "description": "Official information website for the GainProX cryptocurrency."
+
+  }
+
+  </script>
+
+  <style>
+
+    :root {
+
+      --bg: #07111f;
+
+      --panel: #101e30;
+
+      --panel2: #14263a;
+
+      --border: #263b51;
+
+      --text: #f2f7fc;
+
+      --muted: #9aadc1;
+
+      --accent: #26d9b0;
+
+      --blue: #48a9ff;
+
+      --gold: #e8bd66;
+
+      --red: #ff7777;
+
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+
+      margin: 0;
+
+      background: var(--bg);
+
+      color: var(--text);
+
+      font-family: Arial, Helvetica, sans-serif;
+
+      line-height: 1.6;
+
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+
+    a:hover { color: white; }
+
+    .container {
+
+      width: min(1120px, 92%);
+
+      margin: auto;
+
+    }
+
+    header {
+
+      border-bottom: 1px solid var(--border);
+
+      background: rgba(7,17,31,.96);
+
+      position: sticky;
+
+      top: 0;
+
+      z-index: 10;
+
+      backdrop-filter: blur(12px);
+
+    }
+
+    .nav {
+
+      min-height: 72px;
+
+      display: flex;
+
+      justify-content: space-between;
+
+      align-items: center;
+
+      gap: 20px;
+
+    }
+
+    .brand {
+
+      font-size: 23px;
+
+      font-weight: 900;
+
+      letter-spacing: 1px;
+
+      color: white;
+
+    }
+
+    .brand span { color: var(--accent); }
+
+    nav {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      gap: 18px;
+
+      font-size: 13px;
+
+    }
+
+    nav a { color: var(--muted); }
+
+    .hero {
+
+      padding: 85px 0 65px;
+
+      text-align: center;
+
+      background:
+
+        radial-gradient(ellipse at 50% 0%, rgba(38,217,176,.14), transparent 55%);
+
+    }
+
+    .eyebrow {
+
+      color: var(--accent);
+
+      text-transform: uppercase;
+
+      letter-spacing: 3px;
+
+      font-size: 12px;
+
+      font-weight: bold;
+
+    }
+
+    h1 {
+
+      font-size: clamp(42px, 8vw, 76px);
+
+      line-height: 1.05;
+
+      margin: 15px 0;
+
+      letter-spacing: -2px;
+
+    }
+
+    h1 span { color: var(--accent); }
+
+    .hero p {
+
+      color: var(--muted);
+
+      max-width: 650px;
+
+      margin: 20px auto;
+
+      font-size: 17px;
+
+    }
+
+    .coin {
+
+      width: 100px;
+
+      height: 100px;
+
+      margin: 30px auto 20px;
+
+      border-radius: 50%;
+
+      display: grid;
+
+      place-items: center;
+
+      font-size: 49px;
+
+      font-weight: bold;
+
+      color: var(--accent);
+
+      border: 3px solid var(--accent);
+
+      box-shadow: 0 0 45px rgba(38,217,176,.2),
+
+                  inset 0 0 25px rgba(38,217,176,.1);
+
+    }
+
+    .buttons {
+
+      display: flex;
+
+      justify-content: center;
+
+      flex-wrap: wrap;
+
+      gap: 12px;
+
+      margin-top: 28px;
+
+    }
+
+    .btn {
+
+      display: inline-block;
+
+      padding: 12px 21px;
+
+      border-radius: 7px;
+
+      font-weight: bold;
+
+      font-size: 14px;
+
+      border: 1px solid var(--accent);
+
+    }
+
+    .btn.primary {
+
+      background: var(--accent);
+
+      color: #06151a;
+
+    }
+
+    .btn.secondary {
+
+      color: var(--accent);
+
+      background: transparent;
+
+    }
+
+    section { padding: 55px 0; }
+
+    .section-heading { margin-bottom: 25px; }
+
+    .section-heading h2 {
+
+      font-size: 29px;
+
+      margin: 0 0 7px;
+
+    }
+
+    .section-heading p {
+
+      color: var(--muted);
+
+      margin: 0;
+
+    }
+
+    .grid {
+
+      display: grid;
+
+      grid-template-columns: repeat(4, 1fr);
+
+      gap: 15px;
+
+    }
+
+    .card {
+
+      background: var(--panel);
+
+      border: 1px solid var(--border);
+
+      padding: 21px;
+
+      border-radius: 12px;
+
+      min-width: 0;
+
+    }
+
+    .stat-label {
+
+      color: var(--muted);
+
+      font-size: 12px;
+
+      text-transform: uppercase;
+
+      letter-spacing: 1px;
+
+    }
+
+    .stat-value {
+
+      font-size: 25px;
+
+      font-weight: bold;
+
+      margin-top: 8px;
+
+      overflow-wrap: anywhere;
+
+    }
+
+    .stat-note {
+
+      font-size: 11px;
+
+      color: var(--muted);
+
+      margin-top: 5px;
+
+    }
+
+    .green { color: var(--accent); }
+
+    .blue { color: var(--blue); }
+
+    .gold { color: var(--gold); }
+
+    .two-col {
+
+      display: grid;
+
+      grid-template-columns: 1fr 1fr;
+
+      gap: 18px;
+
+    }
+
+    .info-row {
+
+      display: flex;
+
+      justify-content: space-between;
+
+      gap: 15px;
+
+      padding: 11px 0;
+
+      border-bottom: 1px solid var(--border);
+
+      font-size: 14px;
+
+    }
+
+    .info-row:last-child { border-bottom: 0; }
+
+    .info-row span:first-child { color: var(--muted); }
+
+    .code {
+
+      display: block;
+
+      background: #07111f;
+
+      border: 1px solid var(--border);
+
+      padding: 13px;
+
+      border-radius: 7px;
+
+      overflow-x: auto;
+
+      color: var(--accent);
+
+      font-family: monospace;
+
+      font-size: 12px;
+
+      margin: 10px 0;
+
+      white-space: pre-wrap;
+
+      overflow-wrap: anywhere;
+
+    }
+
+    .copy {
+
+      cursor: pointer;
+
+      border: 1px solid var(--border);
+
+      color: var(--accent);
+
+      background: transparent;
+
+      padding: 7px 12px;
+
+      border-radius: 5px;
+
+      margin: 4px 0 12px;
+
+    }
+
+    .pool-card { margin-bottom: 14px; }
+
+    .pool-card h3 { margin-top: 0; }
+
+    .table-wrap {
+
+      overflow-x: auto;
+
+      border: 1px solid var(--border);
+
+      border-radius: 10px;
+
+    }
+
+    table {
+
+      border-collapse: collapse;
+
+      width: 100%;
+
+      min-width: 600px;
+
+      background: var(--panel);
+
+      font-size: 13px;
+
+    }
+
+    th, td {
+
+      padding: 13px;
+
+      text-align: left;
+
+      border-bottom: 1px solid var(--border);
+
+    }
+
+    th {
+
+      color: var(--accent);
+
+      background: var(--panel2);
+
+    }
+
+    td { color: var(--muted); }
+
+    .notice {
+
+      border-left: 3px solid var(--gold);
+
+      background: rgba(232,189,102,.07);
+
+      padding: 14px 17px;
+
+      border-radius: 5px;
+
+      color: var(--muted);
+
+      font-size: 13px;
+
+    }
+
+    .status-dot {
+
+      display: inline-block;
+
+      height: 8px;
+
+      width: 8px;
+
+      background: var(--accent);
+
+      border-radius: 50%;
+
+      margin-right: 6px;
+
+    }
+
+    footer {
+
+      border-top: 1px solid var(--border);
+
+      padding: 35px 0;
+
+      color: var(--muted);
+
+      font-size: 13px;
+
+      text-align: center;
+
+    }
+
+    footer .brand { margin-bottom: 8px; }
+
+    @media(max-width: 800px) {
+
+      .grid { grid-template-columns: repeat(2, 1fr); }
+
+      .two-col { grid-template-columns: 1fr; }
+
+      .nav { align-items: flex-start; flex-direction: column; padding: 14px 0; }
+
+      nav { gap: 12px; }
+
+    }
+
+    @media(max-width: 430px) {
+
+      .grid { grid-template-columns: 1fr 1fr; gap: 9px; }
+
+      .card { padding: 14px; }
+
+      .stat-value { font-size: 19px; }
+
+      nav { font-size: 12px; }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+<header>
+
+  <div class="container nav">
+
+    <a class="brand" href="#">GAIN<span>PROX</span></a>
+
+    <nav>
+
+      <a href="#stats">Statistics</a>
+
+      <a href="#blockchain">Blockchain</a>
+
+      <a href="#nodes">Nodes</a>
+
+      <a href="#mining">Mining</a>
+
+      <a href="#resources">Resources</a>
+
+    </nav>
+
+  </div>
+
+</header>
+
+<main>
+
+  <section class="hero">
+
+    <div class="container">
+
+      <div class="eyebrow">Digital Currency · Proof of Work</div>
+
+      <div class="coin">G</div>
+
+      <h1>GAIN<span>PROX</span></h1>
+
+      <p>
+
+        Discover the GainProX blockchain. Explore network information,
+
+        block activity, mining resources and the GPRX ecosystem.
+
+      </p>
+
+      <div class="buttons">
+
+        <a class="btn primary" href="#stats">Explore Network</a>
+
+        <a class="btn secondary" href="https://gainprox.coinexplorer.space/" target="_blank" rel="noopener">Open Block Explorer</a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section id="stats">
+
+    <div class="container">
+
+      <div class="section-heading">
+
+        <h2>Network Statistics</h2>
+
+        <p>GainProX blockchain and mining network information.</p>
+
+      </div>
+
+      <div class="grid">
+
+        <div class="card">
+
+          <div class="stat-label">Block Height</div>
+
+          <div class="stat-value green" id="blockHeight">830,516</div>
+
+          <div class="stat-note">Last publicly reported pool height</div>
+
+        </div>
+
+        <div class="card">
+
+          <div class="stat-label">Algorithm</div>
+
+          <div class="stat-value">GhostRider</div>
+
+          <div class="stat-note">Proof-of-work algorithm</div>
+
+        </div>
+
+        <div class="card">
+
+          <div class="stat-label">Block Reward</div>
+
+          <div class="stat-value gold">1,500</div>
+
+          <div class="stat-note">GPRX · tracker reference figure</div>
+
+        </div>
+
+        <div class="card">
+
+          <div class="stat-label">Block Time</div>
+
+          <div class="stat-value">124 sec</div>
+
+          <div class="stat-note">Estimated tracker figure</div>
+
+        </div>
+
+        <div class="card">
+
+          <div class="stat-label">Network Hashrate</div>
+
+          <div class="stat-value" id="networkHashrate">89 H/s</div>
+
+          <div class="stat-note">Public tracker reference figure</div>
+
+        </div>
+
+        <div class="card">
+
+          <div class="stat-label">Difficulty</div>
+
+          <div class="stat-value" id="difficulty">2.58</div>
+
+          <div class="stat-note">Public tracker reference figure</div>
+
+        </div>
+
+        <div class="card">
+
+          <div class="stat-label">Ticker</div>
+
+          <div class="stat-value green">GPRX</div>
+
+          <div class="stat-note">GainProX</div>
+
+        </div>
+
+        <div class="card">
+
+          <div class="stat-label">Market Price</div>
+
+          <div class="stat-value">$0.00</div>
+
+          <div class="stat-note">No verified live quote displayed</div>
+
+        </div>
+
+      </div>
+
+      <p class="stat-note" style="margin-top:15px">
+
+        Reference values are not guaranteed live values. The live API section below
+
+        updates only when the explorer endpoints respond successfully.
+
+      </p>
+
+    </div>
+
+  </section>
+
+  <section id="blockchain">
+
+    <div class="container">
+
+      <div class="section-heading">
+
+        <h2>Blockchain Information</h2>
+
+        <p>Core network details and blockchain explorer access.</p>
+
+      </div>
+
+      <div class="two-col">
+
+        <div class="card">
+
+          <h3>Coin Information</h3>
+
+          <div class="info-row"><span>Coin name</span><strong>GainProX</strong></div>
+
+          <div class="info-row"><span>Symbol</span><strong>GPRX</strong></div>
+
+          <div class="info-row"><span>Algorithm</span><strong>GhostRider</strong></div>
+
+          <div class="info-row"><span>Consensus</span><strong>Proof of Work</strong></div>
+
+          <div class="info-row"><span>Block reward reference</span><strong>1,500 GPRX</strong></div>
+
+          <div class="info-row"><span>Estimated block interval</span><strong>124 seconds</strong></div>
+
+          <div class="info-row"><span>Explorer</span><a href="https://gainprox.coinexplorer.space/" target="_blank" rel="noopener">Open explorer ↗</a></div>
+
+        </div>
+
+        <div class="card">
+
+          <h3>Live Explorer API</h3>
+
+          <p style="color:var(--muted);font-size:13px">
+
+            The site attempts to retrieve current block height and difficulty
+
+            from the public explorer.
+
+          </p>
+
+          <div class="info-row"><span>API block height</span><strong id="apiHeight">Checking...</strong></div>
+
+          <div class="info-row"><span>API difficulty</span><strong id="apiDifficulty">Checking...</strong></div>
+
+          <div class="info-row"><span>API status</span><strong id="apiStatus">Connecting...</strong></div>
+
+          <button class="copy" onclick="refreshStats()">Refresh blockchain data</button>
+
+          <p class="stat-note">Live API availability depends on explorer access and browser CORS permissions.</p>
+
+        </div>
+
+      </div>
+
+      <div class="card" style="margin-top:18px">
+
+        <h3>Explore Blockchain Data</h3>
+
+        <p style="color:var(--muted);font-size:14px">
+
+          Verify blocks, transactions and wallet activity using the public explorer.
+
+        </p>
+
+        <div class="buttons" style="justify-content:flex-start">
+
+          <a class="btn secondary" href="https://gainprox.coinexplorer.space/" target="_blank" rel="noopener">Blocks & Transactions</a>
+
+          <a class="btn secondary" href="https://gainprox.coinexplorer.space/" target="_blank" rel="noopener">Wallet Addresses</a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section id="nodes">
+
+    <div class="container">
+
+      <div class="section-heading">
+
+        <h2>Network Nodes</h2>
+
+        <p>Publicly listed GainProX peer connection information.</p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Known Network Peers</h3>
+
+        <p style="color:var(--muted);font-size:13px">
+
+          These are publicly listed peer addresses. Availability and connectivity
+
+          should be verified before relying on an individual node.
+
+        </p>
+
+        <code class="code">addnode=93.184.156.45:15289</code>
+
+        <button class="copy" onclick="copyText('addnode=93.184.156.45:15289')">Copy node</button>
+
+        <code class="code">addnode=152.67.248.126:15289</code>
+
+        <button class="copy" onclick="copyText('addnode=152.67.248.126:15289')">Copy node</button>
+
+        <code class="code">addnode=123.253.61.161:15289</code>
+
+        <button class="copy" onclick="copyText('addnode=123.253.61.161:15289')">Copy node</button>
+
+        <code class="code">addnode=183.88.212.13:15289</code>
+
+        <button class="copy" onclick="copyText('addnode=183.88.212.13:15289')">Copy node</button>
+
+        <div class="info-row"><span>Reported node software</span><strong>v1.1.13.30</strong></div>
+
+        <div class="info-row"><span>Reported Stratum port</span><strong>6909</strong></div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section id="mining">
+
+    <div class="container">
+
+      <div class="section-heading">
+
+        <h2>Mining GainProX</h2>
+
+        <p>Mining information, pool connections and setup examples.</p>
+
+      </div>
+
+      <div class="two-col">
+
+        <div class="card pool-card">
+
+          <h3>Mining-Dutch</h3>
+
+          <p style="color:var(--muted);font-size:13px">
+
+            Publicly listed GainProX GhostRider mining pool with multiple
+
+            payout modes.
+
+          </p>
+
+          <div class="info-row"><span>Algorithm</span><strong>GhostRider</strong></div>
+
+          <div class="info-row"><span>PROP fee</span><strong>1.00%</strong></div>
+
+          <div class="info-row"><span>PPLNS fee</span><strong>1.00%</strong></div>
+
+          <div class="info-row"><span>D-PPS fee</span><strong>1.50%</strong></div>
+
+          <div class="info-row"><span>SOLO fee</span><strong>0.50%</strong></div>
+
+          <a class="btn secondary" href="https://www.mining-dutch.nl/pools/gainprox.php" target="_blank" rel="noopener">Pool Details</a>
+
+        </div>
+
+        <div class="card pool-card">
+
+          <h3>AikaPool</h3>
+
+          <p style="color:var(--muted);font-size:13px">
+
+            Another publicly listed pool for GainProX mining.
+
+          </p>
+
+          <div class="info-row"><span>Algorithm</span><strong>GhostRider</strong></div>
+
+          <div class="info-row"><span>Stratum host</span><strong>stratum.aikapool.com</strong></div>
+
+          <div class="info-row"><span>Stratum port</span><strong>6909</strong></div>
+
+          <div class="info-row"><span>Protocol</span><strong>Stratum</strong></div>
+
+          <a class="btn secondary" href="https://aikapool.com/gprx/" target="_blank" rel="noopener">Pool Statistics</a>
+
+        </div>
+
+      </div>
+
+      <div class="card" style="margin-top:18px">
+
+        <h3>Mining Connection Examples</h3>
+
+        <p style="color:var(--muted);font-size:13px">
+
+          Example connection formats. Use the pool's current instructions
+
+          and your own wallet address before starting a miner.
+
+        </p>
+
+        <h4>Mining-Dutch · Americas</h4>
+
+        <code class="code">stratum+tcp://americas.mining-dutch.nl:3407</code>
+
+        <button class="copy" onclick="copyText('stratum+tcp://americas.mining-dutch.nl:3407')">Copy address</button>
+
+        <h4>Mining-Dutch · Europe</h4>
+
+        <code class="code">stratum+tcp://europe.mining-dutch.nl:3407</code>
+
+        <button class="copy" onclick="copyText('stratum+tcp://europe.mining-dutch.nl:3407')">Copy address</button>
+
+        <h4>AikaPool</h4>
+
+        <code class="code">stratum+tcp://stratum.aikapool.com:6909</code>
+
+        <button class="copy" onclick="copyText('stratum+tcp://stratum.aikapool.com:6909')">Copy address</button>
+
+        <div class="notice">
+
+          Mining software, hardware compatibility, pool fees and payout settings
+
+          can change. Confirm the current pool configuration before mining.
+
+          Never paste your wallet recovery phrase or private keys into a mining
+
+          application or website.
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section id="resources">
+
+    <div class="container">
+
+      <div class="section-heading">
+
+        <h2>GainProX Resources</h2>
+
+        <p>Useful public resources for the GPRX ecosystem.</p>
+
+      </div>
+
+      <div class="grid">
+
+        <div class="card">
+
+          <h3>Block Explorer</h3>
+
+          <p style="color:var(--muted);font-size:13px">Inspect blockchain activity and transactions.</p>
+
+          <a href="https://gainprox.coinexplorer.space/" target="_blank" rel="noopener">Visit Explorer ↗</a>
+
+        </div>
+
+        <div class="card">
+
+          <h3>Mining Pool Stats</h3>
+
+          <p style="color:var(--muted);font-size:13px">Review mining pool listings and network data.</p>
+
+          <a href="https://miningpoolstats.stream/gainprox" target="_blank" rel="noopener">View Statistics ↗</a>
+
+        </div>
+
+        <div class="card">
+
+          <h3>GitHub</h3>
+
+          <p style="color:var(--muted);font-size:13px">Explore the publicly listed project repository.</p>
+
+          <a href="https://github.com/gprotocolx/gainprox" target="_blank" rel="noopener">View Repository ↗</a>
+
+        </div>
+
+        <div class="card">
+
+          <h3>Mining-Dutch</h3>
+
+          <p style="color:var(--muted);font-size:13px">Review pool settings and mining information.</p>
+
+          <a href="https://www.mining-dutch.nl/pools/gainprox.php" target="_blank" rel="noopener">Visit Pool ↗</a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section>
+
+    <div class="container">
+
+      <div class="notice">
+
+        <strong>Important information:</strong> GainProX network statistics,
+
+        mining figures and third-party pool information are provided for
+
+        informational purposes. Figures may be delayed, incomplete or
+
+        inconsistent between providers. This website does not guarantee
+
+        coin value, mining profitability, investment returns, network
+
+        availability or the accuracy of third-party services.
+
+      </div>
+
+    </div>
+
+  </section>
+
+</main>
+
+<footer>
+
+  <div class="container">
+
+    <div class="brand">GAIN<span>PROX</span></div>
+
+    <p>GainProX · GPRX · GhostRider Proof of Work</p>
+
+    <p>
+
+      <a href="https://gainprox.coinexplorer.space/" target="_blank" rel="noopener">Explorer</a>
+
+      &nbsp;|&nbsp;
+
+      <a href="https://github.com/gprotocolx/gainprox" target="_blank" rel="noopener">GitHub</a>
+
+      &nbsp;|&nbsp;
+
+      <a href="https://miningpoolstats.stream/gainprox" target="_blank" rel="noopener">Mining Statistics</a>
+
+    </p>
+
+    <p>© <span id="year"></span> GainProX. All rights reserved.</p>
+
+  </div>
+
+</footer>
+
+<script>
+
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  function copyText(value) {
+
+    if (navigator.clipboard && window.isSecureContext) {
+
+      navigator.clipboard.writeText(value)
+
+        .then(() => alert("Copied to clipboard"))
+
+        .catch(() => fallbackCopy(value));
+
+    } else {
+
+      fallbackCopy(value);
+
+    }
+
+  }
+
+  function fallbackCopy(value) {
+
+    const el = document.createElement("textarea");
+
+    el.value = value;
+
+    document.body.appendChild(el);
+
+    el.select();
+
+    document.execCommand("copy");
+
+    el.remove();
+
+    alert("Copied to clipboard");
+
+  }
+
+  async function getJson(url) {
+
+    const response = await fetch(url, { cache: "no-store" });
+
+    if (!response.ok) throw new Error("API request failed");
+
+    return response.json();
+
+  }
+
+  async function refreshStats() {
+
+    const status = document.getElementById("apiStatus");
+
+    const height = document.getElementById("apiHeight");
+
+    const difficulty = document.getElementById("apiDifficulty");
+
+    status.textContent = "Connecting...";
+
+    height.textContent = "Checking...";
+
+    difficulty.textContent = "Checking...";
+
+    const base = "https://gainprox.coinexplorer.space";
+
+    try {
+
+      const results = await Promise.allSettled([
+
+        getJson(base + "/api/getblockcount"),
+
+        getJson(base + "/api/getdifficulty")
+
+      ]);
+
+      let updated = false;
+
+      if (results[0].status === "fulfilled") {
+
+        const value = results[0].value;
+
+        const block = typeof value === "number" ? value :
+
+          (value.result ?? value.blockcount ?? value.blocks ?? value.height);
+
+        if (block !== undefined && block !== null) {
+
+          height.textContent = Number(block).toLocaleString();
+
+          document.getElementById("blockHeight").textContent =
+
+            Number(block).toLocaleString();
+
+          updated = true;
+
+        } else {
+
+          height.textContent = "Unavailable format";
+
+        }
+
+      } else {
+
+        height.textContent = "Unavailable";
+
+      }
+
+      if (results[1].status === "fulfilled") {
+
+        const value = results[1].value;
+
+        const diff = typeof value === "number" ? value :
+
+          (value.result ?? value.difficulty);
+
+        if (diff !== undefined && diff !== null) {
+
+          difficulty.textContent = diff;
+
+          updated = true;
+
+        } else {
+
+          difficulty.textContent = "Unavailable format";
+
+        }
+
+      } else {
+
+        difficulty.textContent = "Unavailable";
+
+      }
+
+      status.textContent = updated ?
+
+        "Some data retrieved" : "API unavailable";
+
+      status.style.color = updated ? "#26d9b0" : "#ff7777";
+
+    } catch (error) {
+
+      status.textContent = "API unavailable";
+
+      status.style.color = "#ff7777";
+
+      height.textContent = "Unavailable";
+
+      difficulty.textContent = "Unavailable";
+
+    }
+
+  }
+
+  refreshStats();
+
+  setInterval(refreshStats, 60000);
+
+</script>
+
+</body>
+
+</html>
